@@ -1,0 +1,13 @@
+# Sana
+
+> Free iPad app that turns an old iPad into a digital picture frame. It shows the photos and videos from the albums you choose, with night mode and an optional date and place caption. It runs on the device, with no account and no cloud; the developer has no access to your photos. Requires iPadOS 15 or later. iPad only. Available in 9 languages (English, Portuguese, Spanish, French, German, Italian, Japanese, Simplified Chinese, Korean).
+
+## Pages
+- [Home (English)](https://sana.werker.com.br/): what Sana does, how it works, FAQ
+- [Home (Portuguese)](https://sana.werker.com.br/pt/): versao em portugues, com perguntas frequentes
+- [About](https://sana.werker.com.br/about.html): the app and the developer
+- [Privacy policy](https://sana.werker.com.br/privacy.html): what data the app uses (English and Portuguese)
+- [App Store](https://apps.apple.com/app/id6817953132): download Sana for iPad
+
+## Contact
+- contato@amaral.pro
