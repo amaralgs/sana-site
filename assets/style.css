@@ -118,3 +118,15 @@ footer .grow { flex: 1; min-width: 200px; }
 a:focus-visible, .btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .slide { animation: none; } .slide:first-child { opacity: 1; } }
+
+/* guias (artigos) */
+.page ul, .page ol { padding-left: 22px; margin: 8px 0 14px; }
+.page li { margin: 6px 0; line-height: 1.55; }
+.page p { line-height: 1.6; }
+.guide-cta { margin-top: 44px; padding: 26px 28px; border: 1px solid var(--line); border-radius: 20px; background: var(--bg-alt); }
+.guide-cta h2 { margin-top: 0; }
+.guides { display: grid; gap: 14px; margin-top: 8px; }
+.guides a { display: block; background: var(--bg); border: 1px solid var(--line); border-radius: 20px; padding: 20px 24px; color: inherit; }
+.guides a:hover { text-decoration: none; border-color: var(--accent); }
+.guides strong { display: block; font-size: 18px; margin-bottom: 4px; }
+.guides span { color: var(--muted); font-size: 15px; }
